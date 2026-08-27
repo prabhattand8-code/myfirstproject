@@ -1,0 +1,1722 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Something For Ojaswini ✨</title>
+
+
+<style>
+
+/* =====================================
+   BASIC
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background: #07000f;
+
+    color: white;
+
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   BACKGROUND
+===================================== */
+
+.background {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -10;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255, 80, 180, .18),
+            transparent 28%
+        ),
+
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(130, 70, 255, .18),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            180deg,
+            #050008,
+            #13001f,
+            #07000f
+        );
+}
+
+
+.stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -9;
+
+    background-image:
+
+        radial-gradient(
+            circle,
+            white 1px,
+            transparent 1.5px
+        ),
+
+        radial-gradient(
+            circle,
+            #ffb7df 1px,
+            transparent 1.5px
+        );
+
+    background-size:
+        120px 120px,
+        200px 200px;
+
+    animation:
+        starsMove 35s linear infinite;
+
+    pointer-events: none;
+}
+
+
+@keyframes starsMove {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-120px);
+    }
+}
+
+
+/* =====================================
+   FLOATING PARTICLES
+===================================== */
+
+.heart {
+
+    position: fixed;
+
+    bottom: -40px;
+
+    pointer-events: none;
+
+    z-index: 50;
+
+    animation:
+        floatHeart linear forwards;
+}
+
+
+@keyframes floatHeart {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =====================================
+   INTRO
+===================================== */
+
+#intro {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+.intro-content {
+
+    max-width: 700px;
+
+    animation:
+        introAppear 1.5s ease;
+}
+
+
+@keyframes introAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(40px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+.small-text {
+
+    color: #ffacd9;
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+}
+
+
+.intro-content h1 {
+
+    font-size:
+        clamp(
+            50px,
+            11vw,
+            100px
+        );
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #ff65ad,
+            #ffd4eb,
+            #c69aff,
+            #ff65ad
+        );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    animation:
+        gradientMove 5s linear infinite;
+}
+
+
+@keyframes gradientMove {
+
+    to {
+        background-position: 300%;
+    }
+}
+
+
+.intro-text {
+
+    margin-top: 25px;
+
+    font-size: 19px;
+
+    line-height: 1.8;
+
+    color: #ddd;
+}
+
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.button {
+
+    margin-top: 35px;
+
+    padding:
+        15px
+        34px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    background:
+
+        linear-gradient(
+            45deg,
+            #ff3e91,
+            #a855f7
+        );
+
+    box-shadow:
+        0 0 25px
+        rgba(255, 60, 150, .35);
+
+    transition: .3s;
+}
+
+
+.button:hover {
+
+    transform:
+        scale(1.08);
+
+    box-shadow:
+        0 0 40px
+        rgba(255, 60, 150, .6);
+}
+
+
+/* =====================================
+   MAIN
+===================================== */
+
+#main {
+
+    display: none;
+
+    animation:
+        fadeIn 1.5s ease;
+}
+
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =====================================
+   SECTIONS
+===================================== */
+
+.section {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding:
+        80px
+        25px;
+}
+
+
+/* =====================================
+   GLASS CARD
+===================================== */
+
+.card {
+
+    width:
+        min(
+            800px,
+            95%
+        );
+
+    padding:
+        50px
+        35px;
+
+    text-align: center;
+
+    border-radius: 35px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .055
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .12
+        );
+
+    backdrop-filter:
+        blur(18px);
+
+    box-shadow:
+        0 20px 70px
+        rgba(0,0,0,.4),
+
+        0 0 50px
+        rgba(255,70,170,.08);
+}
+
+
+.card h2 {
+
+    font-size:
+        clamp(
+            32px,
+            6vw,
+            55px
+        );
+
+    color: #ff9dce;
+
+    margin-bottom: 25px;
+}
+
+
+.card p {
+
+    color: #e7e7e7;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   MYSTERY
+===================================== */
+
+.mystery-icon {
+
+    font-size: 90px;
+
+    animation:
+        mysteryBounce 2s infinite;
+}
+
+
+@keyframes mysteryBounce {
+
+    50% {
+        transform:
+            translateY(-12px)
+            rotate(5deg);
+    }
+}
+
+
+.question {
+
+    font-size: 22px !important;
+
+    color: #ffd1e8 !important;
+
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   COUNTDOWN
+===================================== */
+
+.countdown {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+    flex-wrap: wrap;
+}
+
+
+.time-box {
+
+    width: 100px;
+
+    padding: 20px 10px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .07
+        );
+}
+
+
+.time-box strong {
+
+    display: block;
+
+    font-size: 32px;
+
+    color: #ff9acb;
+}
+
+
+.time-box span {
+
+    font-size: 12px;
+
+    color: #aaa;
+}
+
+
+/* =====================================
+   BIRTHDAY REVEAL
+===================================== */
+
+.cake {
+
+    font-size: 100px;
+
+    animation:
+        cakeBounce 2s infinite;
+}
+
+
+@keyframes cakeBounce {
+
+    50% {
+
+        transform:
+            translateY(-12px);
+    }
+}
+
+
+.reveal-title {
+
+    font-size:
+        clamp(
+            40px,
+            8vw,
+            75px
+        ) !important;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #ff70b5,
+            #ffd5eb,
+            #b18aff
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+
+/* =====================================
+   FUN CARDS
+===================================== */
+
+.fun-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                180px,
+                1fr
+            )
+        );
+
+    gap: 18px;
+
+    margin-top: 35px;
+}
+
+
+.fun-card {
+
+    padding: 25px 15px;
+
+    border-radius: 22px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .1
+        );
+
+    transition: .3s;
+}
+
+
+.fun-card:hover {
+
+    transform:
+        translateY(-8px)
+        rotate(-1deg);
+
+    background:
+        rgba(
+            255,
+            100,
+            180,
+            .1
+        );
+}
+
+
+.fun-card .emoji {
+
+    font-size: 38px;
+
+    margin-bottom: 12px;
+}
+
+
+.fun-card h3 {
+
+    color: #ffc0df;
+
+    margin-bottom: 8px;
+}
+
+
+.fun-card p {
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   PHOTO SECTION
+===================================== */
+
+.photos {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 35px;
+}
+
+
+.photo {
+
+    width: 180px;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+
+    border:
+        2px solid
+        rgba(
+            255,
+            150,
+            210,
+            .6
+        );
+
+    transition: .4s;
+}
+
+
+.photo:hover {
+
+    transform:
+        scale(1.07)
+        rotate(-2deg);
+
+    box-shadow:
+        0 0 30px
+        rgba(
+            255,
+            100,
+            190,
+            .4
+        );
+}
+
+
+/* =====================================
+   FINAL SURPRISE
+===================================== */
+
+.final {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+.gift {
+
+    font-size: 100px;
+
+    cursor: pointer;
+
+    animation:
+        giftBounce 1.5s infinite;
+}
+
+
+@keyframes giftBounce {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+.final-message {
+
+    display: none;
+
+    animation:
+        finalAppear 1s ease;
+}
+
+
+@keyframes finalAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(.8);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+.final-message h2 {
+
+    font-size:
+        clamp(
+            40px,
+            8vw,
+            75px
+        );
+
+    color: #ff9dce;
+}
+
+
+.final-message p {
+
+    margin-top: 25px;
+
+    font-size: 20px;
+
+    line-height: 2;
+
+    color: #eee;
+}
+
+
+.big-name {
+
+    display: block;
+
+    margin-top: 25px;
+
+    font-size:
+        clamp(
+            35px,
+            7vw,
+            60px
+        );
+
+    color: #ff80bd;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:600px) {
+
+    .card {
+
+        padding:
+            40px
+            20px;
+    }
+
+    .card p {
+
+        font-size: 16px;
+    }
+
+    .photo {
+
+        width: 140px;
+
+        height: 180px;
+    }
+
+    .time-box {
+
+        width: 80px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- BACKGROUND -->
+
+<div class="background"></div>
+
+<div class="stars"></div>
+
+
+
+<!-- =====================================
+     INTRO
+===================================== -->
+
+<div id="intro">
+
+    <div class="intro-content">
+
+        <div class="small-text">
+
+            ⚠️ SECRET PAGE DETECTED ⚠️
+
+        </div>
+
+
+        <h1>
+
+            Ojaswini
+
+        </h1>
+
+
+        <p class="intro-text">
+
+            Something has been prepared
+            specifically for you...
+
+            <br><br>
+
+            But there is one small problem.
+
+            <br>
+
+            You have to find out what it is. 👀
+
+        </p>
+
+
+        <button
+            class="button"
+            onclick="startSurprise()"
+        >
+
+            🔐 Unlock Surprise
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     MAIN
+===================================== -->
+
+<div id="main">
+
+
+<!-- =====================================
+     MYSTERY
+===================================== -->
+
+<section class="section">
+
+    <div class="card">
+
+        <div class="mystery-icon">
+
+            🕵️‍♀️
+
+        </div>
+
+
+        <h2>
+
+            Hmm...
+
+        </h2>
+
+
+        <p class="question">
+
+            Ojaswini, do you know why
+            you're here?
+
+        </p>
+
+
+        <p>
+
+            No?
+
+            <br><br>
+
+            Good.
+
+            That's exactly how it was planned. 😌
+
+        </p>
+
+
+        <button
+            class="button"
+            onclick="goTo('clue')"
+        >
+
+            Give me a clue 🔎
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     CLUE
+===================================== -->
+
+<section
+    class="section"
+    id="clue"
+>
+
+    <div class="card">
+
+        <div class="mystery-icon">
+
+            🔮
+
+        </div>
+
+
+        <h2>
+
+            First Clue
+
+        </h2>
+
+
+        <p>
+
+            It happens once every year...
+
+            <br><br>
+
+            Everyone gets excited about it...
+
+            <br><br>
+
+            And there is usually
+            something sweet involved. 👀
+
+        </p>
+
+
+        <button
+            class="button"
+            onclick="goTo('second-clue')"
+        >
+
+            I think I know... 🤔
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     SECOND CLUE
+===================================== -->
+
+<section
+    class="section"
+    id="second-clue"
+>
+
+    <div class="card">
+
+        <div class="mystery-icon">
+
+            🎁
+
+        </div>
+
+
+        <h2>
+
+            Final Clue
+
+        </h2>
+
+
+        <p>
+
+            There might be cake.
+
+            <br><br>
+
+            There might be presents.
+
+            <br><br>
+
+            There might even be
+            something unexpected.
+
+            <br><br>
+
+            And the person this is for
+            has a very important name...
+
+        </p>
+
+
+        <button
+            class="button"
+            onclick="goTo('reveal')"
+        >
+
+            Reveal it! 👀
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     BIRTHDAY REVEAL
+===================================== -->
+
+<section
+    class="section"
+    id="reveal"
+>
+
+    <div class="card">
+
+        <div class="cake">
+
+            🎂
+
+        </div>
+
+
+        <h2 class="reveal-title">
+
+            SURPRISE! 🎉
+
+        </h2>
+
+
+        <h2>
+
+            It's Your Birthday!
+
+        </h2>
+
+
+        <p>
+
+            And yes...
+
+            <br><br>
+
+            This entire little adventure
+            was just to reach this moment.
+
+            <br><br>
+
+            🎊
+
+            <strong>
+                HAPPY BIRTHDAY,
+                OJASWINI!
+            </strong>
+
+            🎊
+
+        </p>
+
+
+        <button
+            class="button"
+            onclick="goTo('birthday')"
+        >
+
+            Continue 🎈
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     BIRTHDAY WISH
+===================================== -->
+
+<section
+    class="section"
+    id="birthday"
+>
+
+    <div class="card">
+
+        <h2>
+
+            Today's Mission 🎯
+
+        </h2>
+
+
+        <p>
+
+            Your mission for today:
+
+        </p>
+
+
+        <div class="fun-grid">
+
+
+            <div class="fun-card">
+
+                <div class="emoji">
+                    🍰
+                </div>
+
+                <h3>
+                    Eat Cake
+                </h3>
+
+                <p>
+                    This one is mandatory.
+                </p>
+
+            </div>
+
+
+            <div class="fun-card">
+
+                <div class="emoji">
+                    😂
+                </div>
+
+                <h3>
+                    Laugh A Lot
+                </h3>
+
+                <p>
+                    At least 100 times.
+                </p>
+
+            </div>
+
+
+            <div class="fun-card">
+
+                <div class="emoji">
+                    🎁
+                </div>
+
+                <h3>
+                    Get Surprises
+                </h3>
+
+                <p>
+                    You've earned them.
+                </p>
+
+            </div>
+
+
+            <div class="fun-card">
+
+                <div class="emoji">
+                    📸
+                </div>
+
+                <h3>
+                    Make Memories
+                </h3>
+
+                <p>
+                    Take lots of pictures.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="button"
+            onclick="goTo('photos')"
+        >
+
+            Next Surprise 📸
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     PHOTOS
+===================================== -->
+
+<section
+    class="section"
+    id="photos"
+>
+
+    <div class="card">
+
+        <h2>
+
+            Memory Zone 📸
+
+        </h2>
+
+
+        <p>
+
+            Every birthday deserves
+            some good memories.
+
+            <br><br>
+
+            Add your favourite pictures here.
+
+        </p>
+
+
+        <div class="photos">
+
+
+            <!--
+                PUT THESE FILES IN THE
+                SAME FOLDER AS THIS HTML:
+
+                photo1.jpg
+                photo2.jpg
+                photo3.jpg
+            -->
+
+
+            <img
+                src="photo1.png"
+                class="photo"
+                alt="Memory"
+            >
+
+
+            <img
+                src="photo2.png"
+                class="photo"
+                alt="Memory"
+            >
+
+
+            <img
+                src="photo3.png"
+                class="photo"
+                alt="Memory"
+            >
+
+
+        </div>
+
+
+        <button
+            class="button"
+            onclick="goTo('final')"
+        >
+
+            Wait... There's More 🎁
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FINAL GIFT
+===================================== -->
+
+<section
+    class="final"
+    id="final"
+>
+
+    <div>
+
+        <div
+            class="gift"
+            onclick="openGift()"
+            id="gift"
+        >
+
+            🎁
+
+        </div>
+
+
+        <p style="margin-top:20px;color:#aaa;">
+
+            Something is inside...
+
+            <br>
+
+            Click the gift.
+
+        </p>
+
+
+        <div
+            class="final-message"
+            id="finalMessage"
+        >
+
+            <h2>
+
+                Surprise! 🎉
+
+            </h2>
+
+
+            <p>
+
+                And that's the end
+                of your little birthday adventure. 😄
+
+                <br><br>
+
+                I hope today brings you
+
+                <br>
+
+                lots of smiles 😊
+
+                <br>
+
+                lots of cake 🎂
+
+                <br>
+
+                lots of laughter 😂
+
+                <br>
+
+                and lots of amazing memories ✨
+
+                <br><br>
+
+                Have an absolutely
+                <strong>awesome birthday!</strong>
+
+            </p>
+
+
+            <span class="big-name">
+
+                Ojaswini 💗
+
+            </span>
+
+
+            <button
+                class="button"
+                onclick="celebrate()"
+            >
+
+                🎉 PARTY TIME 🎉
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    🎂 Happy Birthday Ojaswini ✨
+
+</footer>
+
+
+</div>
+
+
+
+<script>
+
+
+/* =====================================
+   START SURPRISE
+===================================== */
+
+function startSurprise() {
+
+    document
+        .getElementById("intro")
+        .style.display = "none";
+
+
+    document
+        .getElementById("main")
+        .style.display = "block";
+
+
+    createHeart();
+
+}
+
+
+
+/* =====================================
+   SCROLL
+===================================== */
+
+function goTo(id) {
+
+    document
+        .getElementById(id)
+        .scrollIntoView({
+
+            behavior: "smooth"
+
+        });
+
+}
+
+
+
+/* =====================================
+   CREATE FLOATING HEART
+===================================== */
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+
+    heart.className = "heart";
+
+
+    const emojis = [
+
+        "❤️",
+        "💗",
+        "💕",
+        "💖",
+        "✨",
+        "🌸"
+
+    ];
+
+
+    heart.innerHTML =
+        emojis[
+            Math.floor(
+                Math.random() *
+                emojis.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+
+    heart.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(
+
+        () => heart.remove(),
+
+        10000
+
+    );
+
+}
+
+
+/* =====================================
+   CONTINUOUS PARTICLES
+===================================== */
+
+setInterval(
+
+    createHeart,
+
+    800
+
+);
+
+
+
+/* =====================================
+   OPEN FINAL GIFT
+===================================== */
+
+function openGift() {
+
+    const gift =
+        document.getElementById("gift");
+
+
+    const message =
+        document.getElementById("finalMessage");
+
+
+    gift.style.display = "none";
+
+
+    message.style.display = "block";
+
+
+    for (
+        let i = 0;
+        i < 20;
+        i++
+    ) {
+
+        setTimeout(
+            createHeart,
+            i * 100
+        );
+
+    }
+
+}
+
+
+
+/* =====================================
+   FINAL CELEBRATION
+===================================== */
+
+function celebrate() {
+
+    for (
+        let i = 0;
+        i < 60;
+        i++
+    ) {
+
+        setTimeout(
+            createHeart,
+            i * 50
+        );
+
+    }
+
+
+    setTimeout(
+
+        () => {
+
+            alert(
+                "🎉 HAPPY BIRTHDAY OJASWINI! 🎂💗✨"
+            );
+
+        },
+
+        800
+
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+```
